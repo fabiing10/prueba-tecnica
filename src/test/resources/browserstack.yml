@@ -1,0 +1,18 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+platforms:
+  - browserName: Chrome
+    browserVersion: latest
+    os: Windows
+    osVersion: 11
+  - browserName: Firefox
+    browserVersion: latest
+    os: Windows
+    osVersion: 11
+
+parallelsPerPlatform: 2
+browserstackLocal: false
+
+buildName: OrangeHRM E2E Tests
+projectName: OrangeHRM Test Automation
